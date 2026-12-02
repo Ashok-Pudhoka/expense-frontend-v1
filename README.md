@@ -1,4 +1,4 @@
-# expense-frontend-v1
+## expense-frontend-v1
 
 Expense app web UI: React 19, Vite, Tailwind CSS 4, shadcn/ui-style components
 (Radix), Recharts and lucide-react. No telemetry or RUM.
